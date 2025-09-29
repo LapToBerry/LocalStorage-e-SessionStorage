@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Contato</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Contato</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="carrinho.html">Carrinho</a>
+      <a href="contato.html">Contato</a>
+      <a href="detectar.html">Detectar</a>
+    </nav>
+    <div class="theme-buttons">
+      <button onclick="setTema('claro')">Claro</button>
+      <button onclick="setTema('escuro')">Escuro</button>
+    </div>
+  </header>
+
+  <div class="caixa">
+    <h2>Formulário de Contato</h2>
+    <form id="formContato">
+      <input type="text" id="nome" placeholder="Nome">
+      <input type="email" id="email" placeholder="Email">
+      <textarea id="mensagem" placeholder="Mensagem"></textarea>
+      <button type="button" onclick="enviarFormulario()">Enviar Dados</button>
+    </form>
+    <p><strong>Últimos dados enviados:</strong></p>
+    <pre id="dadosEnviados"></pre>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="contato.js"></script>
+</body>
+</html>

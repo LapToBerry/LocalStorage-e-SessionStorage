@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  transition: background 0.3s, color 0.3s;
+  padding-top: 70px;
+}
+
+/* Header fixo */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: var(--header-bg);
+  color: var(--header-text);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 1.2rem;
+}
+
+nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: var(--header-text);
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+.theme-buttons button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 20px;
+  margin-left: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  transition: background 0.3s, transform 0.2s;
+}
+
+.theme-buttons button:hover {
+  transform: scale(1.05);
+  background: var(--accent);
+  color: #fff;
+}
+
+/* Caixa de conteúdo */
+.caixa {
+  max-width: 800px;
+  margin: 30px auto;
+  background: var(--card-bg);
+  color: var(--text);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+.caixa h2 {
+  margin-bottom: 15px;
+  color: var(--accent);
+}
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: var(--accent);
+  color: #fff;
+}
+
+input, textarea {
+  display: block;
+  margin: 8px 0;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+pre {
+  background: #222;
+  color: #eee;
+  padding: 10px;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+
+/* Tema Claro */
+.claro {
+  --header-bg: #f5f5f5;
+  --header-text: #333;
+  --btn-bg: #e0e0e0;
+  --btn-text: #333;
+  --card-bg: #ffffff;
+  --text: #111;
+  --accent: #0077ff;
+  background: #fafafa;
+  color: #111;
+}
+
+/* Tema Escuro */
+.escuro {
+  --header-bg: #1f1f1f;
+  --header-text: #f0f0f0;
+  --btn-bg: #333;
+  --btn-text: #f0f0f0;
+  --card-bg: #2a2a2a;
+  --text: #f0f0f0;
+  --accent: #00bfff;
+  background: #121212;
+  color: #f0f0f0;
+}

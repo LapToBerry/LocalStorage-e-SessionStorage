@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrinho</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Carrinho</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="carrinho.html">Carrinho</a>
+      <a href="contato.html">Contato</a>
+      <a href="detectar.html">Detectar</a>
+    </nav>
+    <div class="theme-buttons">
+      <button onclick="setTema('claro')">Claro</button>
+      <button onclick="setTema('escuro')">Escuro</button>
+    </div>
+  </header>
+
+  <div class="caixa">
+    <h2>Carrinho de Compras</h2>
+    <div class="produto">
+      <button onclick="adicionarProduto('Notebook')">Adicionar Notebook</button>
+      <button onclick="removerProduto('Notebook')">Remover Notebook</button>
+    </div>
+    <div class="produto">
+      <button onclick="adicionarProduto('Celular')">Adicionar Celular</button>
+      <button onclick="removerProduto('Celular')">Remover Celular</button>
+    </div>
+    <p><strong>Itens no carrinho:</strong></p>
+    <ul id="listaCarrinho"></ul>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="carrinho.js"></script>
+</body>
+</html>

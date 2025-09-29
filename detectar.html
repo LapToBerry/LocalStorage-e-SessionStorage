@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Detectar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Detectar</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="carrinho.html">Carrinho</a>
+      <a href="contato.html">Contato</a>
+      <a href="detectar.html">Detectar</a>
+    </nav>
+    <div class="theme-buttons">
+      <button onclick="setTema('claro')">Claro</button>
+      <button onclick="setTema('escuro')">Escuro</button>
+    </div>
+  </header>
+
+  <div class="caixa">
+    <h2>Detecção de alterações no localStorage</h2>
+    <p>Tema atual: <strong id="temaAtual"></strong></p>
+    <p id="eventoStorage">Aguardando alterações...</p>
+    <div style="margin-top:12px"><small>Abra outra aba deste site e altere o tema lá para ver a atualização em tempo real.</small></div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="detectar.js"></script>
+</body>
+</html>
